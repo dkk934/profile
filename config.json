@@ -1,0 +1,177 @@
+{
+  "name": "Hi, I'm DK934",
+  "words_to_eat": 12,
+  "loop_seconds": 50,
+  "start_length": 7,
+  "colors": {
+    "name": "#58a6ff",
+    "text": "#e6edf3",
+    "snake": "#3fb950",
+    "snake_alt": "#2ea043",
+    "tongue": "#ff7b72"
+  },
+  "sections": [
+    {
+      "title": "",
+      "items": [
+        "Aspiring Machine Learning Engineer",
+        "Python",
+        "Rust",
+        "PyTorch",
+        "Neural Networks",
+        "Machine Learning & Pattern Recognition"
+      ]
+    },
+    {
+      "title": "Connect with Me",
+      "items": [
+        "Gmail",
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Discord"
+      ]
+    },
+    {
+      "title": "Languages and Tools",
+      "items": [
+        "html",
+        "css",
+        "c",
+        "cs",
+        "cpp",
+        "python",
+        "javascript",
+        "java",
+        "react",
+        "vite",
+        "express",
+        "nodejs",
+        "mysql",
+        "postgresql",
+        "git",
+        "github",
+        "vscode",
+        "npm",
+        "postman",
+        "unity",
+        "stackoverflow"
+      ]
+    },{
+      "title": "🔥 Streak Stats",
+      "items": [
+        "GitHub Streak Stats"
+      ]
+    }
+  ],
+  "links": {
+    "LinkedIn": {
+      "url": "https://www.linkedin.com/in/deepak-934-dev",
+      "badge": "https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"
+    },
+    "Facebook": {
+      "url": "https://fb.com/dk king",
+      "badge": "https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=facebook&logoColor=white"
+    },
+    "Instagram": {
+      "url": "https://www.instagram.com/dk_k_934",
+      "badge": "https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white"
+    },
+    "Discord": {
+      "url": "https://discord.gg/dk_701",
+      "badge": "https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white"
+    },
+    "Gmail": {
+      "url": "mailto:dkking934@gmail.com",
+      "badge": "https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
+    },
+      "html": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      "badge": "https://skillicons.dev/icons?i=html"
+    },
+    "css": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+      "badge": "https://skillicons.dev/icons?i=css"
+    },
+    "c": {
+      "url": "https://www.learn-c.org/",
+      "badge": "https://skillicons.dev/icons?i=c"
+    },
+    "cs": {
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+      "badge": "https://skillicons.dev/icons?i=cs"
+    },
+    "cpp": {
+      "url": "https://isocpp.org/",
+      "badge": "https://skillicons.dev/icons?i=cpp"
+    },
+    "python": {
+      "url": "https://www.python.org/",
+      "badge": "https://skillicons.dev/icons?i=py"
+    },
+    "javascript": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "badge": "https://skillicons.dev/icons?i=js"
+    },
+    "java": {
+      "url": "https://www.java.com/",
+      "badge": "https://skillicons.dev/icons?i=java"
+    },
+    "react": {
+      "url": "https://react.dev/",
+      "badge": "https://skillicons.dev/icons?i=react"
+    },
+    "vite": {
+      "url": "https://vite.dev/",
+      "badge": "https://skillicons.dev/icons?i=vite"
+    },
+    "express": {
+      "url": "https://expressjs.com/",
+      "badge": "https://skillicons.dev/icons?i=express"
+    },
+    "nodejs": {
+      "url": "https://nodejs.org/",
+      "badge": "https://skillicons.dev/icons?i=nodejs"
+    },
+    "mysql": {
+      "url": "https://www.mysql.com/",
+      "badge": "https://skillicons.dev/icons?i=mysql"
+    },
+    "postgresql": {
+      "url": "https://www.postgresql.org/",
+      "badge": "https://skillicons.dev/icons?i=postgres"
+    },
+    "git": {
+      "url": "https://git-scm.com/",
+      "badge": "https://skillicons.dev/icons?i=git"
+    },
+    "github": {
+      "url": "https://github.com/",
+      "badge": "https://skillicons.dev/icons?i=github"
+    },
+    "vscode": {
+      "url": "https://code.visualstudio.com/",
+      "badge": "https://skillicons.dev/icons?i=vscode"
+    },
+    "npm": {
+      "url": "https://www.npmjs.com/",
+      "badge": "https://skillicons.dev/icons?i=npm"
+    },
+    "postman": {
+      "url": "https://www.postman.com/",
+      "badge": "https://skillicons.dev/icons?i=postman"
+    },
+    "unity": {
+      "url": "https://unity.com/",
+      "badge": "https://skillicons.dev/icons?i=unity"
+    },
+    "stackoverflow": {
+      "url": "https://stackoverflow.com/",
+      "badge": "https://skillicons.dev/icons?i=stackoverflow"
+    },
+    "GitHub Streak Stats": {
+      "url": "https://github-readme-streak-stats.herokuapp.com?user=dkk934%20&theme=transparent&hide_border=true",
+      "badge": "https://github-readme-streak-stats.herokuapp.com?user=dkk934%20&theme=transparent&hide_border=true"
+    }
+  }
+}
