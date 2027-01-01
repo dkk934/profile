@@ -23,6 +23,14 @@
       ]
     },
     {
+      "id": "about",
+      "title": "About Me",
+      "separator": " ",
+      "items": [
+        "I'm an aspiring AI/ML Engineer with a strong foundation in Python, Machine Learning, Statistics, and Linear Algebra. I work with PyTorch, Neural Networks, Computer Vision, and anomaly detection, focusing on building practical AI solutions through hands-on projects and continuous learning."
+      ]
+    },
+    {
       "title": "Connect with Me",
       "items": [
         "Gmail",
@@ -57,14 +65,45 @@
         "unity",
         "stackoverflow"
       ]
-    },{
+    },
+    {
+      "title": "📈 LeetCode Stats",
+      "items": [
+        "LeetCode Stats"
+      ]
+    },
+    {
       "title": "🔥 Streak Stats",
       "items": [
         "GitHub Streak Stats"
       ]
+    },
+    {
+      "title": "⚡ Activity Graph",
+      "items": [
+        "GitHub Activity Graph"
+      ]
+    },
+    {
+      "title": "",
+      "items": [
+        "Footer"
+      ]
     }
   ],
   "links": {
+    "LeetCode Stats": {
+      "url": "",
+      "badge": "https://leetcard.jacoblin.cool/dk_k_934?theme=dark&font=Share%20Tech%20Mono&ext=heatmap"
+    },
+    "GitHub Activity Graph": {
+      "url": "",
+      "badge": "https://github-readme-activity-graph.vercel.app/graph?username=dkk934&theme=react-dark"
+    },
+    "Footer": {
+      "url": "",
+      "badge": "https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&text=DKK934&section=footer&fontColor=0d1117&fontSize=45&fontAlign=50&fontAlignY=65"
+    },
     "LinkedIn": {
       "url": "https://www.linkedin.com/in/deepak-934-dev",
       "badge": "https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"
@@ -85,7 +124,7 @@
       "url": "mailto:dkking934@gmail.com",
       "badge": "https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
     },
-      "html": {
+    "html": {
       "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
       "badge": "https://skillicons.dev/icons?i=html"
     },
@@ -170,7 +209,7 @@
       "badge": "https://skillicons.dev/icons?i=stackoverflow"
     },
     "GitHub Streak Stats": {
-      "url": "https://github-readme-streak-stats.herokuapp.com?user=dkk934%20&theme=transparent&hide_border=true",
+      "url": "",
       "badge": "https://github-readme-streak-stats.herokuapp.com?user=dkk934%20&theme=transparent&hide_border=true"
     }
   }
